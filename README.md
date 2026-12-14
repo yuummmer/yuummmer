@@ -3,30 +3,30 @@
 ![R](https://img.shields.io/badge/R-tidyverse-276DC3)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 
-Open to bioinformatics-oriented PM roles, data stewardship, or short consulting on data quality & FAIR workflows.
+Scientific data infrastructure · Research software · FAIR data · APIs & integrations · Bioinformatics · Developer platforms
 
 ## Hi, I'm Jenny!
 
-10 yrs Product Management (enterprise SaaS, integrations) → now shipping open-source tools for data quality, FAIR workflows, and reproducible science.
+Product leader and open-source developer working at the intersection of data platforms, scientific computing, and research software.
 
-- 🔬 **Now:** Building **FAIRy** — a local-first validator/packager for research datasets (Python/R).  
-- 📊 **Also:** Weekly **TidyTuesday** explorations + small R/Python tools.
-- 🌱 **Learning in public:** notes & experiments in my digital garden.
-- 🎨 **Fun fact:** I’m a glass artist [— see **Mahaila Glass**](https://mahailaglass.squarespace.com/).
+My background combines over a decade of enterprise software experience in APIs, integrations, and data platforms with applied bioinformatics training and hands-on scientific software development.
+
+- 🔬 **Now:** Building **FAIRy** — an open-source, local-first tool for scientific data validation, provenance, and reproducibility.  
+- Exploring scientific data interoperability, multimodal data integration, and automated research data management workflows.
+- Contributing to the scientific Python and open-source communities.
 
 ### Selected work
-- 🧰 **FAIRy (core & skeleton):** local-first dataset validation, rulepacks, pass/warn/fail reports.
+- 🧰 **FAIRy** Configurable, versioned rulepacks, deterministic validation, and machine-readable evidence for research datasets.
 - 📈 **Annual Report Analyzer:** text mining + LLM summaries on public filings.
 - 🧪 **FDA cosmetics RAG bot:** guideline Q&A with document grounding.
 
-### Tech
-`Python` · `Pandas` · `JSON Schema` · `YAML` · `R` · `tidyverse` · `Streamlit` · `LangChain/Ollama` · `GitHub Actions`
+### Community & Speaking
+- PyCon US 2026 Speaker — Preflight Your Data
+- Python Software Foundation Contributing Member
+- PyLadies San Francisco
+- Women In Bio — Daybreak Labs award recipient
 
 ### Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/jenniferslotnick/) · 🌐 [Website](https://yuummmer.github.io/) · 🧪 [Open science notes](#)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jenniferslotnick/)
 
-> If you’re into FAIR data, open science tooling, or bioinformatics PM roles—let’s chat.
-
-
-<!-- GitHub stats from https://github.com/anuraghazra/github-readme-stats -->
-[![Jenny's GitHub stats](https://github-readme-stats.vercel.app/api?username=yuummmer&show_icons=true&theme=transparent)](https://github.com/yuummmer/github-readme-stats)
+Open to product leadership roles in data platforms, developer platforms, integrations, and scientific software, as well as research software collaborations.
